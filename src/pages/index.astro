@@ -23,8 +23,7 @@ const posts = (await getCollection('blog')).sort(
 				posts.map((post) => (
 					<div>
 						<a href={`/posts/${post.id}/`}>
-							<span>{post.id}</span>{' '}
-							<span>{post.data.title}</span>
+							<span>{post.id} {post.data.title}</span>
 						</a>
 					</div>
 				))
