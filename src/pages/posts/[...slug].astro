@@ -1,6 +1,8 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
+import Steam from '../../components/Steam.astro';
+import YouTube from '../../components/YouTube.astro';
 import { SITE_TITLE } from '../../consts';
 
 export async function getStaticPaths() {
@@ -31,7 +33,7 @@ const headTitle = `${SITE_TITLE} - ${post.id} ${post.data.title}`;
 		</header>
 		<hr />
 		<main>
-			<Content />
+			<Content components={{ Steam, YouTube }} />
 		</main>
 		<hr />
 		<footer>

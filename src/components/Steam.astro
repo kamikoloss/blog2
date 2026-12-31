@@ -1,0 +1,17 @@
+---
+interface Props {
+	/** アプリ ID (https://store.steampowered.com/app/<id>/) */
+	id: number | string;
+	title?: string;
+}
+
+const { id, title = 'Steam widget' } = Astro.props;
+---
+
+<iframe
+	width="646"
+	height="190"
+	src={`https://store.steampowered.com/widget/${id}/`}
+	title={title}
+	frameborder="0"
+></iframe>

@@ -22,3 +22,10 @@ All commands are run from the root of the project, from a terminal:
     - `ffmpeg -i input.mp4 -vf scale=640:-1 -r 12 output.webp`
 - 動画の `<Sec>` 秒時点のスクリーンショットを WebP で保存する
     - `ffmpeg -i input.mp4 -ss <Sec> -frames:v 1 output.webp`
+
+## 埋め込みコンポーネント メモ
+
+- 記事の拡張子を `.mdx` にすると使える (`.md` では使えない / import は不要)
+- YouTube: `<YouTube id="Hg-39yld1ho" />`
+- Steam: `<Steam id="1806330" />`
+- `.mdx` では `<br>` を `<br />` と書く
